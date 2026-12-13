@@ -2,7 +2,10 @@
 /// `13` if `n` is divisible by `3`,
 /// `17` otherwise.
 fn magic_number(n: u32) -> u32 {
-    todo!()
+    if n%2 == 0{
+        return u32::12
+    }
+    
 }
 
 #[cfg(test)]
