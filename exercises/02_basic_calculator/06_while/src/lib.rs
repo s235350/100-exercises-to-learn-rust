@@ -3,8 +3,16 @@ pub fn factorial(n: u32) -> u32 {
     // The `todo!()` macro is a placeholder that the compiler
     // interprets as "I'll get back to this later", thus
     // suppressing type errors.
-    // It panics at runtime.
-    todo!()
+    // It panics at runtime
+
+    let mut m: u32 = n;
+    let mut out: u32 = 1;
+    while m > 0 {
+        out = out*m;
+        m-=1
+
+    };
+    out
 }
 
 #[cfg(test)]
