@@ -8,3 +8,21 @@
 //   It should be possible to print its debug representation.
 //
 // Tests are located in the `tests` folder—pay attention to the visibility of your types and methods.
+
+
+#[derive(Debug, PartialEq)]
+pub struct SaturatingU16 {
+    inner: u16,
+}
+impl From<u16> for SaturatingU16 {
+    fn from(int: u16) -> SaturatingU16 {
+        SaturatingU16 { inner: int }
+    }
+}
+impl From<&u16> for SaturatingU16 {
+    fn from(int: &u16) -> SaturatingU16 {
+        SaturatingU16 { inner: *int }
+    }
+}
+
+impl From
